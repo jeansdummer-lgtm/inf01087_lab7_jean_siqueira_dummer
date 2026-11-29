@@ -12,3 +12,5 @@ Este repositório foi criado para a prática dos conceitos básicos de Git e Git
 
 ## Atualizacao de Branch
 Alteracao realizada na branch descricao-projeto para demonstracao de merge.
+
+
